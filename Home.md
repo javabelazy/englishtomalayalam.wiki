@@ -1,0 +1,2 @@
+Welcome to the englishtomalayalam wiki!
+[https://javabelazy.blogspot.com/2014/08/develop-regional-language-translator-in.html](https://javabelazy.blogspot.com/2014/08/develop-regional-language-translator-in.html)
